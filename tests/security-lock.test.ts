@@ -13,6 +13,8 @@ describe('security dependency lock', () => {
     )
     const floors: Record<string, number[]> = {
       '@modelcontextprotocol/sdk': [1, 32, 0],
+      '@hono/node-server': [2, 1, 6],
+      hono: [4, 13, 16],
       zod: [4, 6, 6],
       'proxy-addr': [2, 0, 8],
       'body-parser': [2, 4, 0],
